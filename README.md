@@ -1,4 +1,4 @@
-$$Hi, I'm Raja
+Hi, I'm Raja
 
 Statistics student
 
@@ -6,11 +6,11 @@ I'm a statistics undergraduate at Universitas Padjadjaran. I like turning raw, m
 
 Portfolio · LinkedIn · Email · CV
 
-#About me:
+About me:
 - I study statistics, with a focus on data science, statistical modeling and machine learning.
 - I learn best by building. Each project here starts with a question, uses real data, and ends with a result I can explain in plain language.
 
-#Let's connect
+Let's connect
 
 I'd like to hear about projects, internships and study groups. The quickest way to reach me is email or LinkedIn.
 
