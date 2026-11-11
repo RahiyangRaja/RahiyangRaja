@@ -1,16 +1,18 @@
-## Hi there 👋
+$$Hi, I'm Raja
 
-<!--
-**RahiyangRaja/RahiyangRaja** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Statistics student
 
-Here are some ideas to get you started:
+I'm a statistics undergraduate at Universitas Padjadjaran. I like turning raw, messy data into answers people can act on, and I'm looking for an internship or entry-level role where I can keep learning by doing real work.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Portfolio · LinkedIn · Email · CV
+
+#About me:
+- I study statistics, with a focus on data science, statistical modeling and machine learning.
+- I learn best by building. Each project here starts with a question, uses real data, and ends with a result I can explain in plain language.
+
+#Let's connect
+
+I'd like to hear about projects, internships and study groups. The quickest way to reach me is email or LinkedIn.
+
+Email: rahiyangniskala@gmail.com
+LinkedIn: Rahiyangraja
