@@ -1,7 +1,9 @@
 # Hi, I'm Raja
 
 Im a Statistics student at Universitas Padjadjaran. I use Excel, R, python, SQL, and Google Collab to work with data, providing a clear and confident anaylsis. I'm interested in financial analysis, data preparation, machine learning, and turning data into clean dashboards.
-
+## Portfolio
+- https://rahiyangraja.github.io/
+  
 ## Projects
 - [Tipologi Kesenjangan Gender Provinsi](https://github.com/RahiyangRaja/Tipologi-Kesenjangan-Gender-Provinsi) - Compares K-Means, Fuzzy C-Means, and Ward clustering to build a typology of gender inequality across 38 Indonesian provinces, using eight standardized indicators. Models are evaluated with Silhouette, Davies-Bouldin, and Adjusted Rand Index. [(Live)](https://rahiyangraja.github.io/Tipologi-Kesenjangan-Gender-Provinsi/)
 - [ASEAN Financial Resilience](https://github.com/Febrianggi/financial-resilience) - Partial proportional odds model in R on Global Findex 2021 microdata for 5,359 adults in six ASEAN countries, explaining who can raise emergency funds within 30 days, with a probability simulator in an interactive bilingual dashboard [(Live)](https://febrianggi.github.io/financial-resilience/)
