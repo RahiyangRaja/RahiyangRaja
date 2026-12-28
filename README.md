@@ -15,4 +15,3 @@ Im a Statistics student at Universitas Padjadjaran. I use Excel, R, python, SQL,
 - Linkedin : ['linkedin.com/in/rahiyangraja'](https://www.linkedin.com/in/rahiyangraja/)
 - Email : ['rahiyangniskala@gmail.com'](rahiyangniskala@gmail.com)
 - Github : ['RahiyangRaja'](https://github.com/RahiyangRaja)
-- Instagram : ['@rahiyangraja'](https://www.instagram.com/rahiyangraja/)
